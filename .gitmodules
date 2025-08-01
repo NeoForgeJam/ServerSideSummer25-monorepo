@@ -1,0 +1,39 @@
+[submodule "Behind-You"]
+	path = Behind-You
+	url = https://github.com/NeoForgeJam/jam25-Behind-You.git
+[submodule "BOs-World-Dimension-Nexus"]
+	path = BOs-World-Dimension-Nexus
+	url = https://github.com/NeoForgeJam/jam25-BOs-World-Dimension-Nexus.git
+[submodule "TinyTasks"]
+	path = TinyTasks
+	url = https://github.com/NeoForgeJam/jam25-TinyTasks.git
+[submodule "ImmersiveMagic"]
+	path = ImmersiveMagic
+	url = https://github.com/NeoForgeJam/jam25-ImmersiveMagic.git
+[submodule "Custom-Entity-Leveling"]
+	path = Custom-Entity-Leveling
+	url = https://github.com/NeoForgeJam/jam25-Custom-Entity-Leveling.git
+[submodule "serverside-slayer"]
+	path = serverside-slayer
+	url = https://github.com/NeoForgeJam/jam25-serverside-slayer.git
+[submodule "ScalarSummerStructures"]
+	path = ScalarSummerStructures
+	url = https://github.com/NeoForgeJam/jam25-ScalarSummerStructures
+[submodule "MassResourceInterchange"]
+	path = MassResourceInterchange
+	url = https://github.com/NeoForgeJam/jam25-MassResourceInterchange.git
+[submodule "considerate_endermen"]
+	path = considerate_endermen
+	url = https://github.com/NeoForgeJam/jam25-considerate_endermen.git
+[submodule "villager-brain-config"]
+	path = villager-brain-config
+	url = https://github.com/NeoForgeJam/jam25-villager-brain-config.git
+[submodule "Better-Shulkers"]
+	path = Better-Shulkers
+	url = https://github.com/NeoForgeJam/jam25-Better-Shulkers.git
+[submodule "server-side-horror"]
+	path = server-side-horror
+	url = https://github.com/NeoForgeJam/jam25-server-side-horror.git
+[submodule "Cellworld"]
+	path = Cellworld
+	url = https://github.com/NeoForgeJam/jam25-Cellworld.git
